@@ -8,8 +8,8 @@ A comprehensive backup and restore solution for ArcGIS Online (AGOL) and ArcGIS 
 
 ## Table of Contents
 
-- [Features](#features)
-- [Disclaimer](#disclaimer)
+- [Features](#Features)
+- [Disclaimer](#Disclaimer)
 - [System Requirements](#system-requirements)
 - [Installation](#installation)
 - [Configuration](#configuration)
